@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abonnement - AI Klantenservice</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f3f4f6; min-height: 100vh; }
+    .sidebar { position: fixed; left: 0; top: 0; width: 250px; height: 100%; background: white; border-right: 1px solid #e5e7eb; padding: 1.5rem; }
+    .sidebar h1 { font-size: 1.25rem; color: #2563eb; margin-bottom: 2rem; }
+    .sidebar nav a { display: block; padding: 0.75rem; color: #4b5563; text-decoration: none; border-radius: 0.5rem; margin-bottom: 0.5rem; }
+    .sidebar nav a:hover { background: #f3f4f6; }
+    .sidebar .logout { position: absolute; bottom: 1.5rem; left: 1.5rem; color: #2563eb; text-decoration: none; }
+    .main { margin-left: 250px; padding: 2rem; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .card { background: white; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .card.featured { border: 2px solid #2563eb; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card .price { font-size: 2.5rem; font-weight: bold; color: #2563eb; margin-bottom: 1rem; }
+    .card ul { list-style: none; color: #6b7280; }
+    .card ul li { margin-bottom: 0.5rem; }
+    .btn { display: inline-block; background: #2563eb; color: white; padding: 0.5rem 1rem; border-radius: 0.5rem; text-decoration: none; margin-top: 1rem; border: none; cursor: pointer; }
+    .btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>AI Service</h1>
+    <nav>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/dashboard/chatbots">Chatbots</a>
+      <a href="/dashboard/billing">Abonnement</a>
+    </nav>
+    <a href="/api/logout" class="logout">Uitloggen</a>
+  </aside>
+
+  <main class="main">
+    <h2 style="margin-bottom: 1.5rem;">Kies je abonnement</h2>
+    
+    <div class="pricing">
+      <div class="card">
+        <h3>Gratis</h3>
+        <div class="price">€0<span style="font-size: 1rem; color: #6b7280;">/maand</span></div>
+        <ul>
+          <li>• 1 chatbot</li>
+          <li>• 100 berichten/maand</li>
+          <li>• Basis ondersteuning</li>
+        </ul>
+        <button class="btn" disabled>Huidig plan</button>
+      </div>
+      
+      <div class="card featured">
+        <h3>Starter</h3>
+        <div class="price">€29<span style="font-size: 1rem; color: #6b7280;">/maand</span></div>
+        <ul>
+          <li>• 3 chatbots</li>
+          <li>• 1.000 berichten/maand</li>
+          <li>• Priority ondersteuning</li>
+        </ul>
+        <button class="btn">Upgraden</button>
+      </div>
+      
+      <div class="card">
+        <h3>Pro</h3>
+        <div class="price">€79<span style="font-size: 1rem; color: #6b7280;">/maand</span></div>
+        <ul>
+          <li>• 10 chatbots</li>
+          <li>• 10.000 berichten/maand</li>
+          <li>• 24/7 ondersteuning</li>
+        </ul>
+        <button class="btn">Upgraden</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
